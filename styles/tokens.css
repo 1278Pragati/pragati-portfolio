@@ -1,0 +1,65 @@
+/* ==========================================================================
+   PRAGATI — Artistic Editorial Design Tokens (v2)
+   Risograph / independent zine / playful poster print palette.
+   ========================================================================== */
+
+:root {
+  /* Paper & Ink */
+  --paper: #f6f1e7;
+  --paper-deep: #ebe1cf;
+  --paper-bright: #fffcf5;
+  --ink: #171412;
+  --ink-soft: #312b25;
+  --ink-muted: #584f46;
+  --rule: rgba(23, 20, 18, 0.16);
+  --rule-strong: rgba(23, 20, 18, 0.34);
+
+  /* Bold Spot Inks */
+  --cobalt: #1b45d6;
+  --cobalt-deep: #12319e;
+  --cobalt-tint: #dce4ff;
+  --tomato: #e03c2a;
+  --tomato-deep: #b8291a;
+  --tomato-tint: #fcded9;
+  --butter: #f7d64d;
+  --butter-soft: #fbf0bd;
+  --lavender: #c7bbf2;
+  --lavender-soft: #ebe7f9;
+  --forest: #1f5f47;
+  --pink-stamp: #f5b9cd;
+
+  /* Expressive Typography Pairing */
+  --font-serif: 'Fraunces', 'Iowan Old Style', 'Baskerville', 'Georgia', serif;
+  --font-sans: 'Bricolage Grotesque', 'Avenir Next', 'Helvetica Neue', system-ui, sans-serif;
+  --font-hand: 'Caveat', 'Bradley Hand', 'Noteworthy', cursive;
+  --font-mono: 'IBM Plex Mono', 'American Typewriter', 'Courier New', monospace;
+
+  /* Fluid Type Scale */
+  --fs-hero: clamp(4.2rem, 16.5vw, 15.2rem);
+  --fs-h1: clamp(2.8rem, 6.5vw, 5.6rem);
+  --fs-h2: clamp(2.2rem, 4.8vw, 4.1rem);
+  --fs-h3: clamp(1.5rem, 2.6vw, 2.25rem);
+  --fs-lead: clamp(1.1rem, 1.75vw, 1.42rem);
+  --fs-body: clamp(0.98rem, 1.05vw, 1.07rem);
+  --fs-small: 0.86rem;
+  --fs-micro: 0.72rem;
+
+  /* Spacing & Layout */
+  --container-max: 1360px;
+  --container-narrow: 940px;
+  --gutter: clamp(1.15rem, 3.8vw, 3.2rem);
+  --section-py: clamp(4rem, 7.8vw, 7rem);
+
+  /* Crisp Print Shadows */
+  --shadow-ink: 6px 6px 0 var(--ink);
+  --shadow-ink-lg: 10px 10px 0 var(--ink);
+  --shadow-cobalt: 8px 8px 0 var(--cobalt);
+  --shadow-tomato: 7px 7px 0 var(--tomato);
+  --shadow-butter: 7px 7px 0 var(--butter);
+  --shadow-paper: 0 18px 34px -20px rgba(23, 20, 18, 0.36), 0 4px 10px rgba(23, 20, 18, 0.08);
+
+  /* Motion */
+  --ease-print: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-snap: cubic-bezier(0.34, 1.48, 0.64, 1);
+  --nav-h: 72px;
+}

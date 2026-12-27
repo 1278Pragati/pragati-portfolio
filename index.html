@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pragati Tripathi — Indie Developer Zine &amp; Portfolio</title>
+  <meta name="description" content="Personal artistic editorial portfolio of Pragati Tripathi — B.Tech CSE at VIT (CGPA 9.25/10, 2027), building backend systems and LLM-powered apps with Java, Spring Boot, Spring AI, and PostgreSQL." />
+  <meta name="author" content="Pragati Tripathi" />
+  <meta name="theme-color" content="#f6f1e7" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Pragati — I like figuring things out. And then building them." />
+  <meta property="og:description" content="Computer Science student, backend developer, product enthusiast and a person with approximately 17 interests at any given time." />
+  <meta property="og:image" content="assets/og-cover.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Pragati — Indie Developer Zine" />
+  <meta name="twitter:image" content="assets/og-cover.svg" />
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+  <!-- Artistic Editorial Font Pairing: Fraunces + Bricolage Grotesque + Caveat + IBM Plex Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700&family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500;1,9..144,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/base.css" />
+  <link rel="stylesheet" href="styles/home.css" />
+  <link rel="stylesheet" href="styles/projects.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="nav-inner">
+      <a href="#top" class="nav-brand" aria-label="Pragati home">
+        <span class="brand-mark" aria-hidden="true">P</span>
+        <span>PRAGATI<span class="dot">.</span></span>
+        <span class="nav-edition">Zine 01</span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#about">Desk</a></li>
+          <li><a href="#projects">Work</a></li>
+          <li><a href="#journey">Story</a></li>
+          <li><a href="#toolbox">Toolbox</a></li>
+          <li><a href="#experience">Log</a></li>
+          <li><a href="#contact" class="nav-cta">Say Hi ↗</a></li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-drawer">Menu +</button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" data-mobile-drawer aria-hidden="true">
+    <div class="mobile-drawer__top">
+      <span class="nav-brand"><span class="brand-mark">P</span>PRAGATI<span class="dot">.</span></span>
+      <button class="nav-toggle" type="button" data-drawer-close>Close ×</button>
+    </div>
+    <ul class="mobile-drawer__links">
+      <li><a href="#about"><span class="num">01</span> My Desk</a></li>
+      <li><a href="#projects"><span class="num">02</span> Projects</a></li>
+      <li><a href="#journey"><span class="num">03</span> Journey</a></li>
+      <li><a href="#toolbox"><span class="num">04</span> Toolbox</a></li>
+      <li><a href="#experience"><span class="num">05</span> Experience</a></li>
+      <li><a href="#contact"><span class="num">06</span> Contact</a></li>
+    </ul>
+    <p class="mobile-drawer__foot">“Writing Java, exploring GenAI, and wondering what to build next.”</p>
+  </div>
+
+  <main id="main-content">
+    <!-- =====================================================================
+         01. ARTISTIC POSTER HERO
+         ===================================================================== -->
+    <section class="hero" aria-label="Introduction">
+      <div class="hero-sun-disc" aria-hidden="true"></div>
+      <div class="hero-cobalt-arc" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero-meta-strip">
+          <span><strong>Issue 01 / Vol. 2027</strong> &nbsp;·&nbsp; Indie Developer Zine</span>
+          <span class="hero-live-pill">B.Tech Computer Science</span>
+        </div>
+
+        <div class="hero-masthead-wrap">
+          <div class="hero-masthead-echo" aria-hidden="true">Prag<span class="italic-tail">a</span>ti.</div>
+          <h1 class="hero-masthead">
+            Prag<span class="italic-tail">a</span>ti<span class="period">.</span>
+          </h1>
+          <div class="hero-seal" aria-hidden="true">
+            <span class="s-top">Class of</span>
+            <span class="s-year">'27</span>
+            <span class="s-sub">still curious!</span>
+          </div>
+        </div>
+
+        <div class="hero-cover-grid">
+          <div class="hero-copy-col">
+            <p class="hero-statement">
+              <span class="line">Hi, I’m Pragati.</span>
+              <span class="line">I like figuring things out.</span>
+              <span class="line">
+                And then
+                <span class="hero-circled">
+                  building
+                  <svg viewBox="0 0 220 82" fill="none" aria-hidden="true" preserveAspectRatio="none">
+                    <path d="M18 46C14 22 64 9 118 11C176 13 210 27 204 49C198 70 144 76 86 73C35 70 8 56 26 30" stroke="#e03c2a" stroke-width="5" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                them.
+              </span>
+            </p>
+
+            <p class="hero-support">
+              Computer Science student, backend developer, product enthusiast and a person with approximately <span class="hl-butter">17 interests</span> at any given time.
+            </p>
+
+            <div class="hero-cta-row">
+              <a href="#projects" class="btn-ink">Explore the Spreads ↓</a>
+              <button type="button" class="btn-play" data-stamp-btn>Stamp this page ★</button>
+              <a href="#journey" class="btn-arrow-link">My story →</a>
+            </div>
+          </div>
+
+          <div class="hero-art-stage">
+            <img
+              src="assets/art-hero-desk.jpg"
+              alt="Risograph editorial illustration of a creative developer's desk with an open spiral sketchbook, steaming mug, fountain pen, potted plant, yellow sticky note, and cobalt paperclip"
+              class="hero-art-img"
+              width="1024"
+              height="1024"
+            />
+            <div class="hero-floating-note">
+              <span class="tape" aria-hidden="true"></span>
+              <p>“Currently somewhere between writing Java, exploring GenAI and wondering what to build next.”</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kinetic Marquee Tape Strip -->
+    <div class="ticker-band" aria-hidden="true">
+      <div class="ticker-track">
+        <span class="ticker-item">figuring things out <span class="star">✦</span> <span class="mono">Java &amp; Spring Boot</span> <span class="star">✦</span> 17 open tabs <span class="star">✦</span> <span class="mono">GenAI experiments</span> <span class="star">✦</span> zero templates <span class="star">✦</span> <span class="mono">B.Tech CS '27</span> <span class="star">✦</span></span>
+        <span class="ticker-item">figuring things out <span class="star">✦</span> <span class="mono">Java &amp; Spring Boot</span> <span class="star">✦</span> 17 open tabs <span class="star">✦</span> <span class="mono">GenAI experiments</span> <span class="star">✦</span> zero templates <span class="star">✦</span> <span class="mono">B.Tech CS '27</span> <span class="star">✦</span></span>
+      </div>
+    </div>
+
+    <!-- =====================================================================
+         02. ABOUT + INTERACTIVE DRAGGABLE "17 INTERESTS" COLLAGE DESK
+         ===================================================================== -->
+    <section class="editors-note" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-rule">
+          <span><strong>Spread 00</strong> &nbsp;/&nbsp; On My Desk</span>
+          <span>Try dragging the stickers →</span>
+        </div>
+
+        <div class="note-split reveal">
+          <div class="note-story">
+            <span class="editorial-kicker editorial-kicker--tomato">About Me</span>
+            <h2 id="about-heading">Not a neat straight line — and honestly, <span class="underline-cobalt">way more fun</span> that way.</h2>
+
+            <p class="first-para">
+              I’m Pragati, a B.Tech Computer Science student graduating in 2027. I didn’t show up to college with everything mapped out. I wandered through different ideas, got confused plenty of times, learned core CS subjects, and slowly discovered how much I enjoy <strong>backend engineering</strong> — the machinery that makes a product actually work when real people touch it.
+            </p>
+            <p>
+              Right now I gravitate toward <strong>Java</strong>, <strong>Spring Boot</strong>, <strong>GenAI</strong>, and <strong>Forward Deployed Engineering</strong>: understanding messy, everyday problems and building something genuinely useful instead of chasing buzzwords.
+            </p>
+            <p class="hand-note hand-note--tomato" style="margin-top: 1.2rem;">
+              ↳ Mostly, I just enjoy turning “wait, why is this annoying?” into a real, deployed repo.
+            </p>
+
+            <div class="about-polaroid-row">
+              <figure class="polaroid-card" style="margin:0;">
+                <span class="tape" aria-hidden="true"></span>
+                <img src="assets/portrait-pragati.jpg" alt="Portrait of Pragati Tripathi smiling outdoors" width="260" height="273" loading="lazy" />
+                <figcaption class="polaroid-caption">hi, that's me!</figcaption>
+              </figure>
+              <div class="about-edu-badge">
+                <span class="edu-k">Education</span>
+                <span class="edu-school">Vellore Institute of Technology</span>
+                <span class="edu-sub">B.Tech CSE · Sehore, MP · Expected 2027</span>
+                <span class="edu-sub"><strong>CGPA: 9.25 / 10</strong></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="collage-desk-wrap">
+            <div class="collage-desk-head">
+              <span class="editorial-kicker editorial-kicker--ink">Interactive Collage · ~17 Interests</span>
+              <button type="button" class="btn-play" data-shuffle-desk style="padding: 0.42rem 0.85rem;">Shuffle desk ↻</button>
+            </div>
+            <div class="collage-desk" data-collage-desk aria-label="Draggable sticker collage of Pragati's interests">
+              <span class="desk-sticker desk-sticker--butter">Java + Spring Boot</span>
+              <span class="desk-sticker desk-sticker--cobalt">backend architecture</span>
+              <span class="desk-sticker desk-sticker--cream">chai before debugging!</span>
+              <span class="desk-sticker desk-sticker--tomato">reading food labels?</span>
+              <span class="desk-sticker desk-sticker--lavender">GenAI rabbit holes</span>
+              <span class="desk-sticker desk-sticker--ink">17 tabs open</span>
+              <span class="desk-sticker desk-sticker--pink">product thinking</span>
+              <span class="desk-sticker desk-sticker--butter">just start building</span>
+              <span class="desk-bg-label">drag us around ✦</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wavy divider into Projects -->
+    <div class="edge-wave" style="background: var(--paper-deep);" aria-hidden="true">
+      <svg viewBox="0 0 1440 48" preserveAspectRatio="none">
+        <path d="M0,18 C120,46 240,0 360,22 C480,44 600,6 720,24 C840,42 960,4 1080,22 C1200,40 1320,8 1440,26 L1440,48 L0,48 Z" fill="#f6f1e7"/>
+      </svg>
+    </div>
+
+    <!-- =====================================================================
+         03. PROJECTS — Three FULL-BLEED Color-Blocked Poster Spreads
+         ===================================================================== -->
+    <section id="projects" aria-labelledby="projects-heading">
+      <div class="projects-header-band">
+        <div class="container">
+          <div class="section-rule">
+            <span><strong>Main Feature</strong> &nbsp;/&nbsp; Selected Work</span>
+            <span>Three color-blocked spreads · three bespoke illustrations</span>
+          </div>
+
+          <div class="projects-intro reveal">
+            <div>
+              <span class="editorial-kicker editorial-kicker--cobalt">The Projects</span>
+              <h2 id="projects-heading">Things I figured out <em>by building.</em></h2>
+            </div>
+            <p>
+              No identical grid cards here. Every project gets its own full-bleed color world, original risograph artwork, and an interactive artifact you can poke at.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- SPREAD 01: TRUELABEL AI -->
+      <article class="project-band project-band--truelabel reveal" id="truelabel-ai" aria-labelledby="truelabel-title">
+        <span class="band-ghost-num" aria-hidden="true">01</span>
+        <div class="container">
+          <div class="project-spread__top">
+            <span class="issue-num">Spread 01 &nbsp;—&nbsp; TrueLabel AI · Consumer Product</span>
+            <span>Packaging back-panel decoder</span>
+          </div>
+
+          <div class="spread-truelabel">
+            <!-- Left: Packaging back-panel interactive decoder -->
+            <div class="label-artifact" data-truelabel data-cursor-label="DECODE">
+              <span class="tape tape--lavender" aria-hidden="true"></span>
+              <div class="label-header-bar">
+                <span class="label-pack-title" data-pack-title>Crunch &amp; Honey Bar</span>
+                <span class="label-sample-note">Demo Label</span>
+              </div>
+
+              <div class="label-switcher" role="group" aria-label="Choose illustrative food product">
+                <button type="button" class="label-switch-btn is-active" data-product="granola" aria-pressed="true">Granola Bar</button>
+                <button type="button" class="label-switch-btn" data-product="tea" aria-pressed="false">Iced Tea</button>
+                <button type="button" class="label-switch-btn" data-product="crackers" aria-pressed="false">Crackers</button>
+              </div>
+
+              <p class="label-subhead">
+                <span data-pack-note>Illustrative label · ordered by weight</span>
+                <span>Tap an ingredient</span>
+              </p>
+
+              <div class="ingredient-list" data-ing-list></div>
+
+              <div class="label-decoder-box" aria-live="polite">
+                <div class="decoder-kicker">
+                  <span>TrueLabel Plain-Language Note</span>
+                  <span class="decoder-badge decoder-badge--base" data-dec-badge>Main Base</span>
+                </div>
+                <h4 class="decoder-headline" data-dec-head>Mostly oats — that's what gives it structure.</h4>
+                <p class="decoder-text" data-dec-text>Because it's listed first, rolled oats make up the largest share of the bar by weight.</p>
+                <p class="decoder-hint">↳ Weight bars show relative ordering only (illustrative diagram, no invented lab stats).</p>
+              </div>
+            </div>
+
+            <!-- Right: Bespoke Risograph Food-Zine Art + Story -->
+            <div class="project-meta-narrative">
+              <div class="riso-art-wrap">
+                <img src="assets/art-truelabel.jpg" alt="Risograph illustration of a cobalt magnifying glass inspecting a retro food jar and snack box surrounded by citrus slices and oat stalks" class="riso-art" width="1200" height="900" loading="lazy" />
+                <span class="riso-stamp-tag">Decode, don't guess</span>
+              </div>
+
+              <h3 class="project-title" id="truelabel-title">TrueLabel AI</h3>
+              <p class="project-tagline">Turning tiny fine print into something humans can actually read.</p>
+
+              <div class="project-stats-strip" aria-label="TrueLabel AI engineering highlights">
+                <span class="stat-chip">33 REST Endpoints</span>
+                <span class="stat-chip">337 RAG Chunks</span>
+                <span class="stat-chip">14 Flyway Migrations</span>
+                <span class="stat-chip">60+ Test Classes</span>
+              </div>
+
+              <dl class="project-copy-block">
+                <div class="project-copy-row">
+                  <dt>What It Does</dt>
+                  <dd>Scan a barcode (Open Food Facts) or upload label photos (Gemini Vision) to get structured ingredients, a deterministic nutrition score, claim verification, and AI health reports with chat.</dd>
+                </div>
+                <div class="project-copy-row">
+                  <dt>RAG Pipeline</dt>
+                  <dd>Hybrid retrieval (exact match + BM25 + vector search fused via Reciprocal Rank Fusion) with source citations and guardrails against prompt injection &amp; unsafe medical advice.</dd>
+                </div>
+                <div class="project-copy-row">
+                  <dt>Security &amp; CI</dt>
+                  <dd>JWT with refresh-token rotation &amp; reuse detection, rate limiting, GitHub Actions CI with CodeQL, Dockerized and deployed on Render &amp; Vercel.</dd>
+                </div>
+              </dl>
+
+              <p class="project-stack-text">
+                <strong>Stack:</strong> Spring Boot · Angular · PostgreSQL · Gemini Vision · Hybrid RAG · Docker
+              </p>
+
+              <div class="project-actions">
+                <a href="projects/truelabel-ai.html" class="btn-ink">Full Case Study →</a>
+                <a href="#truelabel-ai" class="btn-arrow-link" data-project-github="truelabel">GitHub ↗</a>
+                <a href="#truelabel-ai" class="btn-arrow-link" data-project-live="truelabel">Live Demo ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- SPREAD 02: SPEND TRACE (Butter Yellow Full-Bleed!) -->
+      <article class="project-band project-band--spend reveal" id="spend-trace" aria-labelledby="spend-title">
+        <span class="band-ghost-num" aria-hidden="true">02</span>
+        <div class="container">
+          <div class="project-spread__top">
+            <span class="issue-num">Spread 02 &nbsp;—&nbsp; Spend Trace · Java + Spring Boot</span>
+            <span>Annotated financial journal</span>
+          </div>
+
+          <div class="spread-spend">
+            <div class="project-meta-narrative">
+              <div class="riso-art-wrap">
+                <img src="assets/art-spendtrace.jpg" alt="Risograph collage of a curling paper receipt, duplicate slip crossed out in red highlighter, lavender calculator, coins, and coffee ring on butter yellow" class="riso-art" width="1200" height="900" loading="lazy" />
+                <span class="riso-stamp-tag">Clean data first!</span>
+              </div>
+
+              <h3 class="project-title" id="spend-title">SpendTrace</h3>
+              <p class="project-tagline">Because tracking expenses shouldn’t feel like wrestling spreadsheets.</p>
+
+              <div class="project-stats-strip" aria-label="SpendTrace engineering highlights">
+                <span class="stat-chip">20+ REST Endpoints</span>
+                <span class="stat-chip">26 Passing Tests</span>
+                <span class="stat-chip">SHA-256 Dedup</span>
+                <span class="stat-chip">Live on Render</span>
+              </div>
+
+              <dl class="project-copy-block">
+                <div class="project-copy-row">
+                  <dt>Parsing</dt>
+                  <dd>Parses CSV &amp; PDF bank statements (including password-protected and scanned PDFs via Tesseract OCR), normalizes merchants in a 3-tier pipeline (rules, learned rules, LLM fallback), and deduplicates re-uploads with SHA-256.</dd>
+                </div>
+                <div class="project-copy-row">
+                  <dt>AI + Math</dt>
+                  <dd>Gemini via Spring AI for merchant classification &amp; a pgvector RAG assistant — all financial math is computed deterministically in Java with model failover on 429/503 errors.</dd>
+                </div>
+                <div class="project-copy-row">
+                  <dt>Privacy</dt>
+                  <dd>Masks PII (UPI IDs, PAN, account numbers) before storage &amp; LLM prompts, with uploaded files processed strictly in memory.</dd>
+                </div>
+              </dl>
+
+              <p class="project-stack-text">
+                <strong>Stack:</strong> Spring Boot · Spring AI · Angular · PostgreSQL (pgvector) · Tesseract OCR · Docker
+              </p>
+
+              <div class="project-actions">
+                <a href="projects/spend-trace.html" class="btn-ink">Full Case Study →</a>
+                <a href="#spend-trace" class="btn-arrow-link" data-project-github="spendtrace">GitHub ↗</a>
+                <a href="#spend-trace" class="btn-arrow-link" data-project-live="spendtrace">Live Demo ↗</a>
+              </div>
+            </div>
+
+            <div class="journal-board" data-spendtrace data-cursor-label="TRACE">
+              <div class="journal-controls" role="group" aria-label="Inspect Spend Trace pipeline stage">
+                <button type="button" class="stage-btn" data-stage="raw" aria-pressed="false">01. Raw Import</button>
+                <button type="button" class="stage-btn is-active" data-stage="dedup" aria-pressed="true">02. Hash &amp; Fingerprint</button>
+                <button type="button" class="stage-btn" data-stage="clean" aria-pressed="false">03. Sanitized</button>
+              </div>
+
+              <div class="receipt-slip">
+                <span class="tape" aria-hidden="true"></span>
+                <div class="receipt-head">
+                  <strong>SPEND TRACE LEDGER</strong>
+                  <span>PERSONAL JOURNAL · ILLUSTRATIVE SAMPLE</span>
+                </div>
+                <div class="receipt-hash-bar">
+                  <span data-hash-file>SHA-256: 9f4c...a81d</span>
+                  <span class="hash-status" data-hash-status>DUPLICATE CAUGHT</span>
+                </div>
+                <div class="receipt-rows" data-receipt-rows aria-live="polite"></div>
+                <div class="receipt-note-box" data-receipt-note></div>
+              </div>
+
+              <p class="journal-caption">Illustrative transaction flow — no invented metrics.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- SPREAD 03: CAMPUS ERRANDS (Soft Lavender Full-Bleed!) -->
+      <article class="project-band project-band--campus reveal" id="campus-errands" aria-labelledby="campus-title">
+        <span class="band-ghost-num" aria-hidden="true">03</span>
+        <div class="container">
+          <div class="project-spread__top">
+            <span class="issue-num">Spread 03 &nbsp;—&nbsp; Campus Errands · Real-Time Full-Stack</span>
+            <span>Illustrated campus corridor board</span>
+          </div>
+
+          <div class="spread-campus">
+            <div class="noticeboard" data-campus data-cursor-label="PIN">
+              <div class="riso-art-wrap" style="margin-bottom: 0;">
+                <img src="assets/art-campus.jpg" alt="Risograph illustrated top-down college campus map with domed library, hostel buildings, bicycle, red pushpin, takeaway coffee cup, and dotted paths" class="riso-art" width="1200" height="900" loading="lazy" />
+                <span class="riso-stamp-tag">Peer-to-peer campus</span>
+              </div>
+
+              <div class="errand-slips" role="group" aria-label="Select campus errand example">
+                <button type="button" class="errand-slip is-active" data-errand="print" aria-pressed="true">
+                  <span class="slip-tag">Errand #A</span>
+                  <span class="slip-title">Print 12 notes &amp; drop at Hostel A</span>
+                  <span class="slip-route">Library → Hostel A</span>
+                </button>
+                <button type="button" class="errand-slip" data-errand="coffee" aria-pressed="false">
+                  <span class="slip-tag">Errand #B</span>
+                  <span class="slip-title">Grab iced coffee from canteen</span>
+                  <span class="slip-route">Canteen → Quad</span>
+                </button>
+                <button type="button" class="errand-slip" data-errand="lab" aria-pressed="false">
+                  <span class="slip-tag">Errand #C</span>
+                  <span class="slip-title">Return lab kit to CS Dept desk</span>
+                  <span class="slip-route">Hostel A → CS Block</span>
+                </button>
+              </div>
+
+              <div class="campus-map-frame">
+                <svg class="campus-map-svg" viewBox="0 0 600 185" role="img" aria-label="Interactive route flow diagram between Library, Hostel A, Canteen, Central Quad, and CS Block">
+                  <g stroke="#171412" stroke-opacity="0.08" stroke-width="1">
+                    <line x1="0" y1="60" x2="600" y2="60" />
+                    <line x1="0" y1="125" x2="600" y2="125" />
+                    <line x1="150" y1="0" x2="150" y2="185" />
+                    <line x1="300" y1="0" x2="300" y2="185" />
+                    <line x1="450" y1="0" x2="450" y2="185" />
+                  </g>
+                  <rect x="232" y="64" width="136" height="54" fill="#ebe1cf" stroke="#171412" stroke-dasharray="4 4" stroke-width="1.3" />
+                  <text x="300" y="96" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="13" fill="#584f46">Central Quad</text>
+                  <path id="route-print" class="map-route-path is-active" d="M100 46 C 175 36, 220 130, 118 142" />
+                  <path id="route-coffee" class="map-route-path" d="M476 142 C 420 124, 360 100, 300 92" />
+                  <path id="route-lab" class="map-route-path" d="M118 142 C 220 156, 360 28, 488 46" />
+                  <rect x="44" y="24" width="112" height="38" fill="#dce4ff" stroke="#171412" stroke-width="2" />
+                  <text x="100" y="48" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="600" fill="#171412">LIBRARY</text>
+                  <rect x="434" y="24" width="116" height="38" fill="#f7d64d" stroke="#171412" stroke-width="2" />
+                  <text x="492" y="48" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="600" fill="#171412">CS BLOCK</text>
+                  <rect x="52" y="124" width="122" height="38" fill="#fffcf5" stroke="#171412" stroke-width="2" />
+                  <text x="113" y="148" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="600" fill="#171412">HOSTEL A</text>
+                  <rect x="424" y="124" width="126" height="38" fill="#fcded9" stroke="#171412" stroke-width="2" />
+                  <text x="487" y="148" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="600" fill="#171412">CANTEEN</text>
+                </svg>
+              </div>
+
+              <div class="campus-flow-bar" aria-live="polite">
+                <span class="campus-flow-label">Under-the-hood flow</span>
+                <div class="campus-flow-steps" data-flow-steps>Angular → JWT Auth (RBAC) → Spring Boot REST → PostgreSQL → WebSocket</div>
+                <p class="campus-flow-detail" data-flow-detail></p>
+              </div>
+            </div>
+
+            <div class="project-meta-narrative">
+              <span class="editorial-kicker editorial-kicker--ink">Project 03</span>
+              <h3 class="project-title" id="campus-title">Campus Errands</h3>
+              <p class="project-tagline">A small student favor wired like a real event-driven backend.</p>
+
+              <p style="margin:0; color: var(--ink-soft);">
+                When you’re stuck in a lab and just need someone already walking past the print shop or canteen, Campus Errands pairs students who need a quick favor with peers who can grab it — and gave me a hands-on playground across persistence, caching, messaging, and live sockets.
+              </p>
+
+              <dl class="project-copy-block">
+                <div class="project-copy-row">
+                  <dt>Platform</dt>
+                  <dd>Multi-user campus delivery app for parcel, food, and printout requests — keeping requests out of chaotic group chats.</dd>
+                </div>
+                <div class="project-copy-row">
+                  <dt>Backend</dt>
+                  <dd>Spring Boot REST APIs, PostgreSQL transactional persistence, DTO validation, centralized exception handling, JWT auth, and role-based access for requesters &amp; runners.</dd>
+                </div>
+                <div class="project-copy-row">
+                  <dt>Real-Time</dt>
+                  <dd>WebSockets push live request &amp; delivery status updates seamlessly to the Angular frontend.</dd>
+                </div>
+              </dl>
+
+              <div class="project-actions">
+                <a href="projects/campus-errands.html" class="btn-ink">Full Case Study →</a>
+                <a href="#campus-errands" class="btn-arrow-link" data-project-github="campuserrands">GitHub ↗</a>
+                <a href="#campus-errands" class="btn-arrow-link" data-project-live="campuserrands">Live Demo ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- =====================================================================
+         04. JOURNEY — Winding Scrapbook Chapters
+         ===================================================================== -->
+    <section class="journey-section" id="journey" aria-labelledby="journey-heading">
+      <div class="container">
+        <div class="section-rule">
+          <span><strong>Scrapbook</strong> &nbsp;/&nbsp; The Story So Far</span>
+          <span>Six honest chapters</span>
+        </div>
+
+        <div class="journey-header reveal">
+          <div>
+            <span class="editorial-kicker editorial-kicker--cobalt">Chapters</span>
+            <h2 id="journey-heading">How I wandered into<br />backend &amp; product building.</h2>
+          </div>
+          <p class="hand-note hand-note--tomato">No dramatic epiphany — just trying things until they clicked!</p>
+        </div>
+
+        <div class="chapters-grid reveal">
+          <article class="chapter chapter--ch1">
+            <span class="tape" aria-hidden="true"></span>
+            <div class="chapter__num-row"><span class="chapter__num">01</span><span class="chapter__tag">Early College</span></div>
+            <h3>Starting without a neat script.</h3>
+            <p>I began college without knowing exactly which corner of CS I wanted. I explored, got occasionally confused, and followed curiosity instead of pretending to have it figured out.</p>
+          </article>
+
+          <article class="chapter chapter--ch2">
+            <span class="tape tape--lavender" aria-hidden="true"></span>
+            <div class="chapter__num-row"><span class="chapter__num">02</span><span class="chapter__tag">Exploration</span></div>
+            <h3>Sampling core CS subjects.</h3>
+            <p>Data structures, OOP, DBMS, operating systems, computer networks — slowly seeing how textbook ideas turn into things that actually run.</p>
+            <p class="chapter__aside">↳ DBMS finally made sense once I built an actual app.</p>
+          </article>
+
+          <article class="chapter chapter--ch3">
+            <span class="tape tape--tomato" aria-hidden="true"></span>
+            <div class="chapter__num-row"><span class="chapter__num">03</span><span class="chapter__tag">Finding a Pull</span></div>
+            <h3>Discovering backend, Java &amp; Spring Boot.</h3>
+            <p>Designing clean APIs, modeling data carefully, and handling edge cases felt weirdly fun — like running a calm kitchen behind a lively dining room.</p>
+          </article>
+
+          <article class="chapter chapter--ch4">
+            <span class="tape" aria-hidden="true"></span>
+            <div class="chapter__num-row"><span class="chapter__num">04</span><span class="chapter__tag">Building</span></div>
+            <h3>Experimenting on real annoyances.</h3>
+            <p>Food labels, messy bank exports, campus favors — turning everyday questions into concrete projects taught me faster than passive tutorials ever did.</p>
+          </article>
+
+          <article class="chapter chapter--ch5">
+            <span class="tape" aria-hidden="true"></span>
+            <div class="chapter__num-row"><span class="chapter__num">05</span><span class="chapter__tag">May – June 2026</span></div>
+            <h3>Software Development Intern · Krittya Pvt. Ltd.</h3>
+            <p>Worked hands-on with Java, Spring Boot, REST APIs, PostgreSQL, Redis, Kafka, WebSockets, JWT auth, and real backend workflows.</p>
+            <p class="chapter__aside">↳ massive jump from “works on localhost” to team backend craft.</p>
+          </article>
+
+          <article class="chapter chapter--ch6">
+            <div class="chapter__num-row"><span class="chapter__num">06</span><span class="chapter__tag">Takeaway</span></div>
+            <p>“Actually starting and building something is how ideas become products.”</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wavy divider into dark poster toolbox -->
+    <div class="edge-wave" style="background: var(--paper);" aria-hidden="true">
+      <svg viewBox="0 0 1440 48" preserveAspectRatio="none">
+        <path d="M0,30 C160,0 320,46 480,22 C640,0 800,44 960,20 C1120,0 1280,44 1440,18 L1440,48 L0,48 Z" fill="#171412"/>
+      </svg>
+    </div>
+
+    <!-- =====================================================================
+         05. TECHNICAL TOOLBOX — Rich Charcoal Ink Gig-Poster Specimen Wall
+         ===================================================================== -->
+    <section class="toolbox-section" id="toolbox" aria-labelledby="toolbox-heading">
+      <div class="container">
+        <div class="section-rule">
+          <span><strong>Poster Sheet</strong> &nbsp;/&nbsp; Technical Toolbox</span>
+          <span>Zero fake skill bars</span>
+        </div>
+
+        <div class="toolbox-head reveal">
+          <div>
+            <span class="editorial-kicker editorial-kicker--light">What I Reach For</span>
+            <h2 id="toolbox-heading">Tools I actually<br /><em>build with.</em></h2>
+          </div>
+          <p>Some of these I reach for daily; others I’m actively deepening through projects. Not claiming mastery of every box — just honest working comfort.</p>
+        </div>
+
+        <div class="toolbox-poster reveal">
+          <div class="poster-tile poster-tile--lang">
+            <div class="poster-tile__kicker"><span>Languages &amp; Frontend</span><span>01</span></div>
+            <p class="poster-tile__words">Java <span class="sep">/</span> SQL <span class="sep">/</span> Angular</p>
+            <p class="poster-tile__note">Plus hands-on exposure to C++ &amp; Python along the way.</p>
+          </div>
+
+          <div class="poster-tile poster-tile--back">
+            <div class="poster-tile__kicker"><span>Backend &amp; Integration</span><span>02</span></div>
+            <p class="poster-tile__words">Spring Boot <span class="sep">/</span> Spring Security <span class="sep">/</span> REST APIs <span class="sep">/</span> JWT <span class="sep">/</span> JPA <span class="sep">/</span> Hibernate <span class="sep">/</span> WebSockets <span class="sep">/</span> Kafka</p>
+            <p class="poster-tile__note">Clean layers, DTO validation, centralized exception handling, real-time events.</p>
+          </div>
+
+          <div class="poster-tile poster-tile--data">
+            <div class="poster-tile__kicker"><span>Data &amp; DevOps</span><span>03</span></div>
+            <p class="poster-tile__words">PostgreSQL <span class="sep">/</span> Redis <span class="sep">/</span> Docker <span class="sep">/</span> GitHub Actions <span class="sep">/</span> Flyway <span class="sep">/</span> Render <span class="sep">/</span> Vercel <span class="sep">/</span> Git <span class="sep">/</span> Postman</p>
+            <p class="poster-tile__note">From local migrations to CI checks and live cloud deploys.</p>
+          </div>
+
+          <div class="poster-tile poster-tile--cs">
+            <div class="poster-tile__kicker"><span>Core CS</span><span>04</span></div>
+            <p class="poster-tile__words">DSA <span class="sep">/</span> OOP <span class="sep">/</span> Operating Systems <span class="sep">/</span> DBMS <span class="sep">/</span> Computer Networks</p>
+            <p class="poster-tile__note">The core fundamentals that pay off every single time something breaks.</p>
+          </div>
+
+          <div class="poster-tile poster-tile--other">
+            <div>
+              <div class="poster-tile__kicker" style="margin-bottom:0.3rem;"><span>Generative AI</span><span>05</span></div>
+              <p class="poster-tile__note">Grounding LLMs inside reliable, deterministic backends.</p>
+            </div>
+            <p class="poster-tile__words" style="margin-bottom:0;">Spring AI <span class="sep">/</span> Gemini <span class="sep">/</span> Prompt Engineering <span class="sep">/</span> RAG <span class="sep">/</span> Embeddings <span class="sep">/</span> pgvector <span class="sep">/</span> LLM Guardrails</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wavy divider out of dark poster into Experience -->
+    <div class="edge-wave" style="background: #171412;" aria-hidden="true">
+      <svg viewBox="0 0 1440 48" preserveAspectRatio="none">
+        <path d="M0,22 C180,48 360,0 540,26 C720,48 900,4 1080,28 C1260,46 1380,10 1440,24 L1440,48 L0,48 Z" fill="#ebe1cf"/>
+      </svg>
+    </div>
+
+    <!-- =====================================================================
+         06. EXPERIENCE — Manila Folder Field Report (Krittya Pvt. Ltd.)
+         ===================================================================== -->
+    <section class="experience-section" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-rule">
+          <span><strong>Field Report</strong> &nbsp;/&nbsp; Experience</span>
+          <span>Summer 2026</span>
+        </div>
+
+        <div class="folder-wrap reveal">
+          <div class="folder-tab">Internship File · 2026</div>
+          <article class="dossier">
+            <div class="dossier-body">
+              <div>
+                <span class="editorial-kicker editorial-kicker--cobalt">Role</span>
+                <h2 class="dossier-company" id="experience-heading">Krittya Pvt. Ltd.</h2>
+                <p class="dossier-role">Software Development Intern</p>
+                <span class="dossier-date-stamp">May 2026 – June 2026</span>
+                <p class="dossier-side-note">Two months inside real backend workflows, reading unfamiliar code, and learning how production services fit together.</p>
+              </div>
+
+              <div>
+                <h3 class="dossier-log-title">What I worked on</h3>
+                <ul class="dossier-list">
+                  <li><span class="idx">01</span><span>Built REST APIs in <strong>Java &amp; Spring Boot</strong> with <strong>JWT authentication, Bean Validation, DTOs</strong>, and centralized exception handling in a layered architecture.</span></li>
+                  <li><span class="idx">02</span><span>Integrated <strong>PostgreSQL, Redis, Kafka, and WebSockets</strong> for persistence, caching, async messaging, and real-time updates.</span></li>
+                  <li><span class="idx">03</span><span>Reproduced and <strong>debugged API issues end to end</strong> using Postman and server logs.</span></li>
+                </ul>
+                <p class="dossier-stack-line"><strong>Stack:</strong> Java · Spring Boot · JWT · Bean Validation · DTOs · PostgreSQL · Redis · Kafka · WebSockets · Postman</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =======================================================================
+       07. BACK COVER CONTACT (Cobalt Blue Poster)
+       ======================================================================= -->
+  <footer class="site-footer" id="contact">
+    <span class="footer-giant-bg" aria-hidden="true">hi!</span>
+    <div class="container footer-inner">
+      <div class="footer-grid">
+        <div>
+          <span class="editorial-kicker editorial-kicker--light">Back Cover · Contact</span>
+          <h2 class="footer-heading">Have something<br /><em>interesting</em> to build?</h2>
+          <p class="footer-sub">I’m always up for interesting problems, collaborative projects and conversations about technology.</p>
+        </div>
+
+        <div class="footer-actions">
+          <button type="button" class="footer-contact-item" data-action="email">
+            <span><span class="label">Email (Click to copy)</span><span class="value" data-email-value>pragati1278@gmail.com</span></span>
+            <span class="arrow" aria-hidden="true">⧉</span>
+          </button>
+          <a href="#contact" class="footer-contact-item" data-link="linkedin">
+            <span><span class="label">LinkedIn</span><span class="value">Connect with Pragati</span></span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a href="#contact" class="footer-contact-item" data-link="github">
+            <span><span class="label">GitHub</span><span class="value">Browse repositories</span></span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a href="#contact" class="footer-contact-item footer-resume-btn" data-link="resume">
+            <span><span class="label">CV / Curriculum Vitae</span><span class="value">Download Resume</span></span>
+            <span class="arrow" aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-colophon">
+        <span>PRAGATI — Zine 01 &nbsp;·&nbsp; Set in Fraunces, Bricolage Grotesque, Caveat &amp; IBM Plex Mono</span>
+        <div class="footer-colophon-right">
+          <span>Original risograph illustrations &nbsp;·&nbsp; B.Tech CS ’27</span>
+          <button type="button" class="back-to-top" data-scroll-top>Back to top ↑</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts/site-config.js"></script>
+  <script src="scripts/main.js"></script>
+  <script src="scripts/showcases.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f6f1e7"/>
+  <rect x="34" y="34" width="1132" height="562" fill="none" stroke="#191714" stroke-width="2"/>
+  <line x1="34" y1="108" x2="1166" y2="108" stroke="#191714" stroke-width="1.5"/>
+  <text x="64" y="80" font-family="monospace" font-size="20" letter-spacing="4" fill="#5d564d">ISSUE 01 — DEVELOPER NOTEBOOK</text>
+  <text x="1136" y="80" text-anchor="end" font-family="monospace" font-size="20" letter-spacing="4" fill="#d93829">B.TECH CS '27</text>
+  <rect x="760" y="160" width="360" height="360" fill="#1d4ed8"/>
+  <text x="940" y="415" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="230" fill="#fcf9f3">P</text>
+  <circle cx="1040" cy="410" r="24" fill="#f6d963"/>
+  <text x="64" y="310" font-family="Georgia, serif" font-weight="600" font-size="136" fill="#191714" letter-spacing="-4">Pragati</text>
+  <rect x="64" y="340" width="520" height="10" fill="#f6d963"/>
+  <text x="64" y="410" font-family="sans-serif" font-size="32" fill="#3a352f">I like figuring things out.</text>
+  <text x="64" y="454" font-family="sans-serif" font-size="32" fill="#3a352f">And then building them.</text>
+  <text x="64" y="544" font-family="monospace" font-size="18" letter-spacing="2.5" fill="#5d564d">JAVA · SPRING BOOT · GENAI · PRODUCT ENGINEERING</text>
+</svg>

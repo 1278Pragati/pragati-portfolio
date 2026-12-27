@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TrueLabel AI — Case Study · Pragati</title>
+  <meta name="description" content="How TrueLabel AI helps everyday consumers decode food and product labels through weight-ordered ingredient breakdown and plain-language explanations." />
+  <meta property="og:title" content="TrueLabel AI — Pragati" />
+  <meta property="og:description" content="Turning dense food packaging back-panels into clear, educational product insights." />
+  <meta property="og:image" content="../assets/og-cover.svg" />
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700&family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles/tokens.css" />
+  <link rel="stylesheet" href="../styles/base.css" />
+  <link rel="stylesheet" href="../styles/projects.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-brand"><span>PRAGATI<span class="dot">.</span></span><span class="nav-edition">Spread 01</span></a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="../index.html#about">Note</a></li>
+          <li><a href="../index.html#projects" class="is-active">Projects</a></li>
+          <li><a href="../index.html#journey">Journey</a></li>
+          <li><a href="../index.html#toolbox">Toolbox</a></li>
+          <li><a href="../index.html#experience">Experience</a></li>
+          <li><a href="#contact" class="nav-cta">Say Hi ↗</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-drawer">Menu +</button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" data-mobile-drawer aria-hidden="true">
+    <div class="mobile-drawer__top">
+      <span class="nav-brand">PRAGATI<span class="dot">.</span></span>
+      <button class="nav-toggle" type="button" data-drawer-close>Close ×</button>
+    </div>
+    <ul class="mobile-drawer__links">
+      <li><a href="../index.html"><span class="num">00</span> Home</a></li>
+      <li><a href="../index.html#projects"><span class="num">01</span> All Projects</a></li>
+      <li><a href="spend-trace.html"><span class="num">02</span> Spend Trace</a></li>
+      <li><a href="campus-errands.html"><span class="num">03</span> Campus Errands</a></li>
+      <li><a href="#contact"><span class="num">04</span> Contact</a></li>
+    </ul>
+    <p class="mobile-drawer__foot">Spread 01 — TrueLabel AI</p>
+  </div>
+
+  <main id="main-content">
+    <section class="case-hero case-hero--cobalt">
+      <div class="container">
+        <a href="../index.html#truelabel-ai" class="case-back">← Back to Portfolio Spread</a>
+        <div class="case-hero-grid">
+          <div>
+            <span class="editorial-kicker editorial-kicker--cobalt">Project 01 · Consumer AI</span>
+            <h1 class="case-title">TrueLabel AI</h1>
+            <p class="case-subtitle">
+              A product built to help ordinary consumers actually understand food and product labels — instead of dumping raw ingredient strings or wrapping a generic AI chatbot around them.
+            </p>
+          </div>
+          <div>
+            <div class="riso-art-wrap" style="margin-bottom:0;">
+              <img src="../assets/art-truelabel.jpg" alt="Risograph illustration of a magnifying glass inspecting a retro food jar and snack box" class="riso-art" width="1200" height="900" />
+            </div>
+            <aside class="case-meta-card">
+            <div class="case-meta-row">
+              <span class="k">Core Stack</span>
+              <span class="v">Spring Boot · Angular · PostgreSQL · Gemini Vision · RAG · Docker</span>
+            </div>
+            <div class="case-meta-row">
+              <span class="k">Highlights</span>
+              <span class="v">33 REST endpoints · 337 RAG chunks · 14 Flyway migrations · 60+ test classes</span>
+            </div>
+            <div class="case-meta-row" id="links">
+              <span class="k">Links</span>
+              <span class="v" style="display:flex; gap:1rem; flex-wrap:wrap; margin-top:0.2rem;">
+                <a href="#links" class="btn-arrow-link" data-project-github="truelabel">GitHub ↗</a>
+                <a href="#links" class="btn-arrow-link" data-project-live="truelabel">Live Demo ↗</a>
+              </span>
+            </div>
+          </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container--narrow case-body">
+      <section class="case-section-block">
+        <div>
+          <span class="num">01 / Context</span>
+          <h2>The Problem</h2>
+        </div>
+        <div class="case-section-content">
+          <p>
+            Packaged food labels are technically transparent, yet practically exhausting to read. Marketing claims sit bold and friendly on the front, while the actual ingredient breakdown hides on the back in dense uppercase chemical names, numeric additives, and fine-print percentages.
+          </p>
+          <p>
+            Most existing tools swing between two extremes: showing a raw list with zero context, or presenting a blank chat prompt where users wouldn’t even know what question to ask first.
+          </p>
+        </div>
+      </section>
+
+      <section class="case-section-block">
+        <div>
+          <span class="num">02 / Approach</span>
+          <h2>The Solution</h2>
+        </div>
+        <div class="case-section-content">
+          <p>
+            TrueLabel AI treats every label like something meant to be decoded visually. Rather than asking people to interrogate a chatbot, it turns a product’s ingredients into structured, plain-language education.
+          </p>
+          <ul class="case-list">
+            <li><strong>Barcode &amp; photo ingestion:</strong> scans barcodes via <strong>Open Food Facts</strong> or parses label photos using <strong>Gemini Vision</strong> into structured ingredients, deterministic nutrition scoring, claim verification, and AI health reports with chat.</li>
+            <li><strong>Hybrid RAG pipeline:</strong> fuses exact match, BM25, and vector search using <strong>Reciprocal Rank Fusion</strong> over <strong>337 additive, allergen, and regulatory chunks</strong> with source citations.</li>
+            <li><strong>Safety guardrails:</strong> input and output checks defend against prompt injection and unsafe medical advice.</li>
+            <li><strong>Security, testing &amp; CI:</strong> JWT with refresh-token rotation &amp; reuse detection, rate limiting, <strong>33 REST endpoints</strong>, <strong>14 Flyway migrations</strong>, <strong>60+ test classes</strong>, GitHub Actions CI with CodeQL; deployed on <strong>Render &amp; Vercel</strong>.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="case-section-block">
+        <div>
+          <span class="num">03 / Craft</span>
+          <h2>Design &amp; Technical Decisions</h2>
+        </div>
+        <div class="case-section-content">
+          <p>
+            The biggest product decision was resisting the “chat box first” template. People standing in a grocery aisle don’t want to type follow-up questions — they want calm hierarchy, instant visual cues, and honest context right away.
+          </p>
+          <p>
+            Structuring the AI output into consistent educational categories (main base, sweeteners/fillers, additives, shelf-life helpers) makes explanations predictable, readable, and easy to display inside clear visual components.
+          </p>
+        </div>
+      </section>
+
+      <section class="case-section-block">
+        <div>
+          <span class="num">04 / Proof</span>
+          <h2>Screenshots &amp; Visual Artifacts</h2>
+        </div>
+        <div class="case-section-content">
+          <div class="proof-frame">
+            <span class="tape" aria-hidden="true"></span>
+            <p class="font-mono" style="font-size:0.74rem; text-transform:uppercase; letter-spacing:0.12em; color:var(--ink);">Screenshot Slot — Ready for your real UI capture</p>
+            <p>Drop your TrueLabel AI screenshot as <code>assets/truelabel-screenshot.png</code> and swap this proof frame in <code>projects/truelabel-ai.html</code>.</p>
+          </div>
+          <p style="margin-top:1rem;">
+            You can also try the interactive illustrative label decoder back on the <a href="../index.html#truelabel-ai" class="underline-cobalt">main portfolio spread</a>.
+          </p>
+        </div>
+      </section>
+
+      <nav class="case-pagination" aria-label="Project navigation">
+        <a href="campus-errands.html" class="case-page-link">
+          <span class="dir">← Previous Spread</span>
+          <span class="name">Campus Errands</span>
+        </a>
+        <a href="spend-trace.html" class="case-page-link case-page-link--next">
+          <span class="dir">Next Spread →</span>
+          <span class="name">Spend Trace</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container footer-inner">
+      <div class="footer-grid">
+        <div>
+          <span class="editorial-kicker editorial-kicker--light">Back Cover · Contact</span>
+          <h2 class="footer-heading">Have something<br /><em>interesting</em> to build?</h2>
+          <p class="footer-sub">I’m always up for interesting problems, collaborative projects and conversations about technology.</p>
+        </div>
+        <div class="footer-actions">
+          <button type="button" class="footer-contact-item" data-action="email">
+            <span><span class="label">Email</span><span class="value" data-email-value>pragati1278@gmail.com</span></span>
+            <span class="arrow" aria-hidden="true">⧉</span>
+          </button>
+          <a href="#contact" class="footer-contact-item footer-resume-btn" data-link="resume" data-prefix="../">
+            <span><span class="label">CV</span><span class="value">Download Resume</span></span>
+            <span class="arrow" aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </div>
+      <div class="footer-colophon">
+        <span>PRAGATI — TrueLabel AI Case Study</span>
+        <div class="footer-colophon-right">
+          <a href="../index.html" class="back-to-top">← All Spreads</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../scripts/site-config.js"></script>
+  <script src="../scripts/main.js"></script>
+</body>
+</html>
